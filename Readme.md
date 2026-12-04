@@ -54,16 +54,16 @@ CSC584-Individual-Assignment-1/
 ├── schema.sql                        # Database table creation script
 └── README.md
 ```
-Database Setup
-Start the Java DB server in NetBeans (Services -> Databases -> Java DB -> Start Server).
+## Database Setup
 
-Connect to the database:
-JDBC URL: jdbc:derby://localhost:1527/StudentProfilesDB
+1. Start the **Java DB** server in NetBeans (**Services -> Databases -> Java DB -> Start Server**).
+2. Connect to the database:
+   * **JDBC URL:** `jdbc:derby://localhost:1527/StudentProfilesDB`
+   * **Username:** `app`
+   * **Password:** `app`
+3. Execute `schema.sql` (or run the SQL below) to create the `PROFILE` table:
 
-Username: app
-Password: app
-Execute schema.sql (or run the SQL below) to create the PROFILE table:
-
+```sql
 CREATE TABLE APP.PROFILE (
     STUDENTID VARCHAR(20) PRIMARY KEY,
     NAME VARCHAR(100) NOT NULL,
@@ -72,9 +72,11 @@ CREATE TABLE APP.PROFILE (
     HOBBIES VARCHAR(255),
     INTRODUCTION VARCHAR(500)
 );
+```
 
-How to Run
-Open the project in NetBeans IDE.
-Ensure Java DB is started and connected to StudentProfilesDB.
-Right-click the project -> Clean and Build.
-Right-click the project -> Run to deploy on GlassFish Server and launch index.html in your browser.
+## How to Run
+
+1. Open the project in **NetBeans IDE**.
+2. Ensure **Java DB** is started and connected to `StudentProfilesDB`.
+3. Right-click the project -> **Clean and Build**.
+4. Right-click the project -> **Run** to deploy on **GlassFish Server** and launch `index.html` in your browser.lassFish Server and launch index.html in your browser.
