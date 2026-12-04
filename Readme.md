@@ -53,7 +53,7 @@ CSC584-Individual-Assignment-1/
 ├── build.xml                         # Ant build script
 ├── schema.sql                        # Database table creation script
 └── README.md
-
+```
 Database Setup
 Start the Java DB server in NetBeans (Services -> Databases -> Java DB -> Start Server).
 
