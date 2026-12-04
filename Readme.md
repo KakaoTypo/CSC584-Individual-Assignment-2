@@ -19,7 +19,7 @@ A Java EE web application built with Servlets, JSP, and Java DB (Apache Derby) f
 ![Profile Submission Form]("C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013457 (add).png")
 
 ### 2. Submitted Profile Confirmation (`profile.jsp`)
-![Profile Confirmation]("C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013527 (view).png")
+![Profile Confirmation]("[C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013527 (view).png")](https://github.com/KakaoTypo/CSC584-Individual-Assignment-2/blob/main/Screenshot%202026-12-05%20013344%20(record).png)
 
 ### 3. View & Search Profiles (`viewProfiles.jsp`)
 ![View All Profiles]("C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013344 (record).png")
