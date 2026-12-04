@@ -32,6 +32,8 @@ A Java EE web application built with Servlets, JSP, and Java DB (Apache Derby) f
 * **IDE:** Apache NetBeans
 
 ## Project Structure
+## Project Structure
+```text
 CSC584-Individual-Assignment-1/
 ├── src/
 │   └── java/
