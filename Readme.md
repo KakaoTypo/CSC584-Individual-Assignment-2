@@ -16,13 +16,13 @@ A Java EE web application built with Servlets, JSP, and Java DB (Apache Derby) f
 ## Screenshots
 
 ### 1. Profile Submission Form (`index.html`)
-![Profile Submission Form]("C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013457 (add).png")
+![Profile Submission Form](Screenshot%202026-12-05%20013457%20(add).png)
 
 ### 2. Submitted Profile Confirmation (`profile.jsp`)
-![Profile Confirmation]("[C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013527 (view).png")](https://github.com/KakaoTypo/CSC584-Individual-Assignment-2/blob/main/Screenshot%202026-12-05%20013344%20(record).png)
+![Profile Confirmation](Screenshot%202026-12-05%20013527%20(view).png)
 
 ### 3. View & Search Profiles (`viewProfiles.jsp`)
-![View All Profiles]("C:\Users\hp\Pictures\Screenshots\Screenshot 2026-12-05 013344 (record).png")
+![View All Profiles](Screenshot%202026-12-05%20013344%20(record).png)
 
 ## Tech Stack
 * **Frontend:** HTML5, CSS3, JSP
